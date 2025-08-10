@@ -1,0 +1,62 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Love Message</title>
+        <style>
+            body {
+                background-color: pink;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+                margin: 0;
+                font-family: Arial, sans-serif;
+                color: #800040; /* dark pink text */
+            }
+            h1 {
+                margin: 0 0 20px 0;
+                font-size: 2.5rem;
+            }
+            button {
+                background-color: #b30059; /* dark pink */
+                color: white;
+                border: none;
+                padding: 15px 30px;
+                font-size: 1.1rem;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            button:hover {
+                background-color: #800040;
+            }
+            #emojis {
+                margin-top: 20px;
+                font-size: 3rem;
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+
+        <h1>Afsha, I Love You Jaan 💗</h1>
+        <button id="presentBtn">click here to get the present from Mr.Perfect</button>
+        <div id="emojis">🥚🐣🐥</div>
+
+        <script>
+            const btn = document.getElementById('presentBtn');
+            const emojis = document.getElementById('emojis');
+
+            btn.addEventListener('click', () => {
+                emojis.style.display = 'block';
+                btn.disabled = true; // optional: disable button after clicking
+                btn.style.cursor = 'default';
+            });
+        </script>
+
+    </body>
+    </html>
+    
